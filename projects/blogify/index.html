@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- set the theme before first paint so a dark visitor never sees a white flash -->
+    <script>
+      ;(function () {
+        try {
+          var stored = localStorage.getItem('theme')
+          var dark = stored
+            ? stored === 'dark'
+            : window.matchMedia('(prefers-color-scheme: dark)').matches
+          var root = document.documentElement
+          root.classList.toggle('dark', dark)
+          root.style.colorScheme = dark ? 'dark' : 'light'
+        } catch (e) {}
+      })()
+    </script>
+
+    <title>Snehasish Das – Full-stack engineer</title>
+    <meta
+      name="description"
+      content="yo I'm Snehasish, a full-stack engineer building enterprise document intelligence at ZeonAI."
+    />
+    <meta property="og:title" content="Snehasish Das – Full-stack engineer" />
+    <meta
+      property="og:description"
+      content="yo I'm Snehasish, a full-stack engineer building enterprise document intelligence at ZeonAI."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Mrs+Saint+Delafield&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-CEsSj8fL.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-sqpUiNWX.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

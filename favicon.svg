@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#0a0a0a" />
+  <text
+    x="16"
+    y="22.5"
+    fill="#eeeeee"
+    font-family="Geist, ui-sans-serif, system-ui, sans-serif"
+    font-size="19"
+    font-weight="500"
+    text-anchor="middle"
+  >S</text>
+</svg>
